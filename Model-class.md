@@ -7,7 +7,6 @@ Model class is the main connection between the model and the result. This class 
 |Method name|Return|View documentation|
 |-----------|:----:|:----------------:|
 |`public static config (array $params)` | void | [View](https://github.com/legomolina/simple-orm/wiki/Method-config) |
-|`public static getConnection()` | void | [View]() |
 |`public static query()` | [SqlFunctions]() | [View]() |
 |`public static all()` | [SqlFunctions]() | [View]() |
 |`public static findId()` | array \| boolean | [View]() |
