@@ -1,4 +1,4 @@
-<u>###Navigation</u>
+<u>Navigation</u>
 
 * [Home](https://github.com/legomolina/simple-orm/wiki)
 * [Getting started](https://github.com/legomolina/simple-orm/wiki/Getting-started)
