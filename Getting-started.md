@@ -1,5 +1,3 @@
-# Getting started
-
 ### Installing
 First of all is installing it in your project. Using [composer](https://getcomposer.org/) is the fastest and easiest way to accomplish that.
 
