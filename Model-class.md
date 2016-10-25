@@ -6,5 +6,5 @@ Model class is the main connection between the model and the result. This class 
 ### Methods
 
 |Method name|Return|View documentation|
-|-----------|:----:|-----------------:|
-|public static config (array $params) | void | [config($params)]() |
+|-----------|:----:|:----------------:|
+|public static config (array $params) | void | [View](https://github.com/legomolina/simple-orm/wiki/public-static-config(array-$params)) |
