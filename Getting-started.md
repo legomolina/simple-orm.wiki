@@ -22,11 +22,11 @@ Now, you are ready to set the basic configuration in order to let SimpleORM conn
 
 ```php 
 \SimpleORM\Model::config(array(
-        'name' => 'my_database_name',
-        'user' => 'my_user',
-        'pass' => '*******',
-        'host' => 'my_host'
-    ));
+    'name' => 'my_database_name',
+    'user' => 'my_user',
+    'pass' => '*******',
+    'host' => 'my_host'
+));
 ```
 
 After that you only need to create your models and use the methods provided.
