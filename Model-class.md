@@ -17,5 +17,3 @@ Model class is the main connection between the model and the result. This class 
 |-----------|:----:|--------|-------|
 |`protected static $table` | null | Contains the name of the table used in the queries | Must be overwritten by child class | 
 |`protected static $idCol` | string "id" | The name of the id field in model | |
-|`private static $connection` | null | Variable that will contain the \mysqli connection object | |
-|`private static $functions` | null | Variable that will contain the [ResultSet]() object | |
