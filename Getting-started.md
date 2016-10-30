@@ -1,7 +1,7 @@
 ### Installing
-First of all is installing it in your project. Using [composer](https://getcomposer.org/) is the fastest and easiest way to accomplish that.
+First of all, is installing it in your project. Using [composer](https://getcomposer.org/) is the fastest and easiest way to accomplish that.
 
-1. Open terminal and navigate to your project directory root.
+1. Open the terminal and navigate to your project directory root.
 2. Copy the code below and execute it.
 
 ```
@@ -29,7 +29,7 @@ Now, you are ready to set the basic configuration in order to let SimpleORM conn
 ));
 ```
 
-After that you only need to create your models and use the methods provided.
+After that, you only need to create your models and use the methods provided.
 ```php
 use \SimpleORM\Model;
 
